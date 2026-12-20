@@ -1,0 +1,26 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "muno-036",
+          "appId": "1:565421411001:android:4022bde9911fd708a92968",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "muno-036",
+          "configurations": {
+            "android": "1:565421411001:android:4022bde9911fd708a92968",
+            "web": "1:565421411001:web:1cf52becb47b84faa92968"
+          }
+        }
+      }
+    }
+  }
+}

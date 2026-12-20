@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "565421411001",
+    "project_id": "muno-036",
+    "storage_bucket": "muno-036.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565421411001:android:4022bde9911fd708a92968",
+        "android_client_info": {
+          "package_name": "com.example.muno"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "565421411001-fegeq1kq48opp2qrhud57vjkttmls0le.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.muno",
+            "certificate_hash": "f5c88e985312b067e1f75ccda0ed7289c21a8be9"
+          }
+        },
+        {
+          "client_id": "565421411001-l7na9k2tll6tkvdlvjn22a165jnppkkv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4mrQz9mZfZKkjvGz4X0U_oZjI9cCJy3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "565421411001-l7na9k2tll6tkvdlvjn22a165jnppkkv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "565421411001-7kf4b1arj9eqjiaeg7bbriuoool7ehrm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.muno"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
